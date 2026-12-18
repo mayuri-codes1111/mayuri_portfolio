@@ -1,9 +1,9 @@
-# Hi, Mi Mayuri! 👋
+# Hi, I'm Mayuri! 👋
 MCA Student | Pune
 
 ## About Me
-Mi MCA student ahe. Mala IT Internship pahije.
-Mala Website banvayla ani Testing karayla avadta.
+I am an MCA student. I am looking for an IT Internship in Pune.
+I like Web Development and Software Testing.
 
 ## My Skills
 - HTML, CSS
@@ -12,8 +12,7 @@ Mala Website banvayla ani Testing karayla avadta.
 - GitHub
 
 ## My Project
-Portfolio Website - GitHub var banavla ahe
+Portfolio Website - Created on GitHub
 
-## Contact
-Email: mayuri@gmail.com
+## Gmail-dmayu47@gmail.com
 Location: Pune
